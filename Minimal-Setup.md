@@ -38,7 +38,7 @@ Die Investiton in (USB) Kamera und ScreenCapture Device bleiben erhalten, das Au
 
 ### Mischpult
 
-Die Anschaffung eines USB Mischpults (https://www.amazon.de/s?k=behringer+mischpult+usb&i=electronics&__mk_de_DE=ÅMÅŽÕÑ&ref=nb_sb_noss_1) ergibt die Möglichkeit weitere Audioquellen vorab abzumischen und gesammelt zu OBS einzuspielen. Dies können weitere drahtlose oder drahtgebundene Mikrofone sein. Bei drahtlosen Geräten ist zu beachten, dass sich die Frequenzen umschalten lassen (um störungsfrei mit weiteren Sets zusammenarbeiten zu können) und die gewählten Frequenzen anmeldefrei sind. Die Auswahl des Mixers sollte groß genug sein um die notwendige Anzahl an gewünschten Audioquellen einbinden zu können und klein genug um das Budget nicht über Gebühr zu strapazieren. Zwischen 60 und 200 € sind taugliche Geräte mit 2 bis 16 Kanäle zu finden
+Die Anschaffung eines [USB Mischpults](https://www.amazon.de/s?k=behringer+mischpult+usb&i=electronics&__mk_de_DE=ÅMÅŽÕÑ&ref=nb_sb_noss_1) ergibt die Möglichkeit weitere Audioquellen vorab abzumischen und gesammelt zu OBS einzuspielen. Dies können weitere drahtlose oder drahtgebundene Mikrofone sein. Bei drahtlosen Geräten ist zu beachten, dass sich die Frequenzen umschalten lassen (um störungsfrei mit weiteren Sets zusammenarbeiten zu können) und die gewählten Frequenzen anmeldefrei sind. Die Auswahl des Mixers sollte groß genug sein um die notwendige Anzahl an gewünschten Audioquellen einbinden zu können und klein genug um das Budget nicht über Gebühr zu strapazieren. Zwischen 60 und 200 € sind taugliche Geräte mit 2 bis 16 Kanäle zu finden
 
 ### Mikrofone
 
